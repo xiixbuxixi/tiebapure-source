@@ -1,0 +1,31 @@
+{
+  "name": "TiebaPure 源",
+  "identifier": "com.wangyongfu.tiebapure.source",
+  "subtitle": "第三方百度贴吧客户端",
+  "description": "TiebaPure 未签名 IPA 的自动更新源",
+  "iconURL": "https://avatars.githubusercontent.com/u/186150610?v=4",
+  "headerURL": "https://avatars.githubusercontent.com/u/186150610?v=4",
+  "website": "https://github.com/infinityf4p/TiebaPure-iOS",
+  "tintColor": "#1F6FEB",
+  "featuredApps": ["dev.infinityf4p.tiebapure"],
+  "apps": [
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "subtitle": "第三方百度贴吧客户端",
+      "localizedDescription": "SwiftUI 写的贴吧第三方客户端，只看帖、搜索、签到。",
+      "iconURL": "https://avatars.githubusercontent.com/u/186150610?v=4",
+      "tintColor": "#1F6FEB",
+      "category": "social",
+      "screenshots": [],
+      "version": "1.4.15",
+      "versionDate": "2026-10-10",
+      "versionDescription": "修首页刷新与重复请求；最低 iOS 16.4",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+      "size": 9347637,
+      "minOSVersion": "16.4"
+    }
+  ],
+  "news": []
+}
