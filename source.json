@@ -7,7 +7,9 @@
   "headerURL": "https://avatars.githubusercontent.com/u/186150610?v=4",
   "website": "https://github.com/infinityf4p/TiebaPure-iOS",
   "tintColor": "#1F6FEB",
-  "featuredApps": ["dev.infinityf4p.tiebapure"],
+  "featuredApps": [
+    "dev.infinityf4p.tiebapure"
+  ],
   "apps": [
     {
       "name": "TiebaPure",
@@ -21,7 +23,7 @@
       "screenshots": [],
       "version": "1.4.15",
       "versionDate": "2026-10-10",
-      "versionDescription": "修首页刷新与重复请求；最低 iOS 16.4",
+      "versionDescription": "Stabilizes Home tab reselection and refresh behavior after scrolling.",
       "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
       "size": 9347637,
       "minOSVersion": "16.4"
