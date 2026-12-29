@@ -21,11 +21,11 @@
       "tintColor": "#1F6FEB",
       "category": "social",
       "screenshots": [],
-      "version": "1.4.15",
-      "versionDate": "2026-10-10",
-      "versionDescription": "Stabilizes Home tab reselection and refresh behavior after scrolling.",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-      "size": 9347637,
+      "version": "1.5.0",
+      "versionDate": "2026-12-28",
+      "versionDescription": "修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+      "size": 9640960,
       "minOSVersion": "16.4"
     }
   ],
