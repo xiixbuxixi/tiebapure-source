@@ -21,11 +21,11 @@
       "tintColor": "#1F6FEB",
       "category": "social",
       "screenshots": [],
-      "version": "1.5.0",
-      "versionDate": "2026-12-28",
-      "versionDescription": "修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-      "size": 9640960,
+      "version": "1.5.1",
+      "versionDate": "2026-12-30",
+      "versionDescription": "修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+      "size": 9595357,
       "minOSVersion": "16.4"
     }
   ],
