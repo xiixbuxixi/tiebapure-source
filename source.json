@@ -21,11 +21,11 @@
       "tintColor": "#1F6FEB",
       "category": "social",
       "screenshots": [],
-      "version": "1.5.1",
-      "versionDate": "2026-12-30",
-      "versionDescription": "修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。",
-      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-      "size": 9595357,
+      "version": "1.5.2",
+      "versionDate": "2027-01-01",
+      "versionDescription": "在「我的 → 我的回帖」点一条回复，可以回到原帖并定位到那一楼。回复在楼中楼里时，应用会打开父楼层，继续查找目标回复。翻页失败可以原地重试。",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+      "size": 9727719,
       "minOSVersion": "16.4"
     }
   ],
